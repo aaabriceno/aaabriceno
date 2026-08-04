@@ -1,4 +1,4 @@
-# 💫 Sobre mi:
+# Sobre mi:
 CS Student @ UCSP | Cybersecurity + Anomaly Detection<br>Building ML-based SIEM solutions for public organizations.<br>C++, Python, Elixir. Algorithms over everything.
 
 
