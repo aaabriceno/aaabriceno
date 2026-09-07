@@ -1,5 +1,5 @@
 # Sobre mi:
-CS Student @ UCSP | Cybersecurity + Anomaly Detection<br>Building ML-based SIEM solutions for public organizations.<br>C++, Python, Elixir. Algorithms over everything.
+CS Student @ UCSP | Cybersecurity + Vulnerability Detection<br>Building ML-based SIEM solutions for public organizations.<br>C++, Python, Elixir. Algorithms over everything.
 
 
 ## 🌐 Redes Sociales:
