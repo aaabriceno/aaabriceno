@@ -1,57 +1,28 @@
-# Sobre mi:
-CS Student @ UCSP | Cybersecurity + Vulnerability Detection<br>Building ML-based SIEM solutions for public organizations.<br>C++, Python, Elixir. Algorithms over everything.
+# Anthony Briceño Quiroz
 
+Computer Science student @ UCSP (Arequipa, Peru) · Cybersecurity, vulnerability detection and full-stack development.
 
-## 🌐 Redes Sociales:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/aaabriceno) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:anthonyquiroz305@gmail.com) 
+*Estudiante de Ciencia de la Computación en la UCSP. Me enfoco en ciberseguridad, detección de vulnerabilidades y desarrollo full-stack.*
 
-# 💻 Tecnologias:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Scala](https://img.shields.io/badge/scala-%23DC322F.svg?style=for-the-badge&logo=scala&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Elixir](https://img.shields.io/badge/elixir-%234B275F.svg?style=for-the-badge&logo=elixir&logoColor=white) ![Haskell](https://img.shields.io/badge/Haskell-5e5086?style=for-the-badge&logo=haskell&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![AMD](https://img.shields.io/badge/AMD-%23000000.svg?style=for-the-badge&logo=amd&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![PlayStation Network](https://img.shields.io/badge/PSN-%230070D1.svg?style=for-the-badge&logo=Playstation&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Inkscape](https://img.shields.io/badge/Inkscape-e0e0e0?style=for-the-badge&logo=inkscape&logoColor=080A13) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white)
-# 📊 Estadísticas de GitHub:
-![](https://github-readme-stats.shion.dev/api?username=aaabriceno&theme=shadow_blue&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=aaabriceno&theme=shadow_blue&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+**Currently:** thesis research on C/C++ source-code vulnerability detection (small, locally-deployable models) and its application to the Peruvian public sector. Looking for cybersecurity internships and junior roles from January 2027.
 
-## 🚀 Proyectos
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/anthony-briceno-quiroz) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:anthonyquiroz305@gmail.com)
 
-<table>
-<tr>
-<td width="50%">
+## Stack
 
-### 🎮 3D City Scene
-**OpenGL + C++** ✅
+![C++](https://img.shields.io/badge/C++-00599C?logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/Python-3670A0?logo=python&logoColor=ffdd54) ![Elixir](https://img.shields.io/badge/Elixir-4B275F?logo=elixir&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-5586A4?logo=opengl&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 
-Renderizado 3D interactivo de escena urbana. ~3000 líneas.
+## Projects
 
-</td>
-<td width="50%">
+| Project | Stack | What it is |
+|---|---|---|
+| [Inventory system (CEDHI)](https://github.com/aaabriceno/Proyecto_Inventario_CEDHI) | Python, Frappe/ERPNext | Inventory management system, deployed on AWS. |
+| [Multiplayer quiz game](https://github.com/aaabriceno/Juego_Multijugador_Paradigm_Funcional_QUIZZ) | Elixir, Phoenix | Real-time multiplayer trivia built with a functional paradigm. *(in progress)* |
+| [Programming Languages course project](https://github.com/aaabriceno/Proyecto-Final-del-Curso-Lenguajes-de-Programacion) | Scala | Final project for the Programming Languages course. |
 
-### 🎯 Quiz Game
-**Elixir + Phoenix** 🔄
+### Research (not public yet)
+- **Vulnerability detection in C/C++ source code**: thesis work comparing graph-based and CodeBERT-based approaches, aimed at small, interpretable models that run locally.
+- **Wazuh lab**: local Wazuh stack used to test an anomaly-detection module on security logs.
 
-Juego de trivia web en tiempo real.
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 📊 ERPNext System
-**Frappe** ✅
-
-Sistema de inventario con AWS deployment.
-
-</td>
-<td width="50%">
-
-### 🔐 Anomaly Detection
-**Research** 🔄
-
-Clustering espacial en logs de seguridad.
-
-</td>
-</tr>
-</table>
-
-## 🎵 Musica
-
-Don Toliver • Travis Scott • Kanye West • Playboi Carti • The Weeknd
+## Cybersecurity notes
+Write-ups coming soon: analysis of a real phishing SMS campaign targeting Peruvian users, and HackTheBox machines.
